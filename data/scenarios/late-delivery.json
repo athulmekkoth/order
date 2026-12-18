@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "1.0",
+  "eventId": "evt-001",
+  "orderId": "ORD-1001",
+  "eventType": "ORDER_DELIVERED",
+  "timestamp": "2026-09-03T12:45:00Z",
+  "payload": {"serviceLevel": "standard", "acceptedAt": "2026-09-03T12:00:00Z"}
+}
